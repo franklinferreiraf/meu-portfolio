@@ -159,29 +159,6 @@
         "arquitetura": "Plataforma Salesforce: Apex na lógica de negócio, Lightning Web Components na interface, Flow para automações e SOQL para consultas.",
         "metricas": {}
       },
-      "europa-pra-vc": {
-        "descricao": "Plataforma internacional para serviços de imigração e comércio internacional.",
-        "descricaoLonga": "Plataforma internacional voltada a serviços relacionados à imigração e ao comércio internacional, com marketplace, painel administrativo e integração entre múltiplas APIs. Construída sobre uma arquitetura escalável com back-end em .NET e front-end em React.",
-        "problema": "A complexidade de serviços de imigração e comércio internacional exigia uma plataforma única, escalável e integrada a diferentes serviços externos.",
-        "solucao": "Uma plataforma completa com marketplace, sistema de pedidos, gestão de usuários e integração de APIs, sustentada por uma arquitetura escalável.",
-        "funcionalidades": [
-          "Integração de APIs",
-          "Marketplace",
-          "Painel administrativo",
-          "Sistema de pedidos",
-          "Gestão de usuários",
-          "Arquitetura escalável"
-        ],
-        "desafios": "Gestão de estado complexo e integração confiável com múltiplos provedores de serviços externos.",
-        "aprendizados": "Experiência prática com integração de APIs de terceiros e desenho de arquiteturas escaláveis em .NET.",
-        "resultados": "Expansão da base de usuários e estabilidade operacional em escala internacional.",
-        "arquitetura": "Back-end em .NET com arquitetura limpa expondo APIs REST, front-end em React e banco de dados PostgreSQL.",
-        "metricas": {
-          "usuarios": "usuários cadastrados",
-          "integracoes": "APIs externas integradas",
-          "pedidos": "pedidos processados por mês"
-        }
-      },
       "grupo-mais-saude": {
         "descricao": "Portal institucional para clínica médica.",
         "descricaoLonga": "Portal institucional para clínica médica, com foco em interface responsiva, SEO, performance e componentes reutilizáveis para facilitar o acesso do paciente às informações de saúde.",

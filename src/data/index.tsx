@@ -97,19 +97,6 @@ export const projetosLista: ProjetoBase[] = [
     metricas: [],
   },
   {
-    id: 'europa-pra-vc',
-    titulo: 'Europa Pra Você',
-    tags: ['React', '.NET', 'PostgreSQL', 'APIs REST'],
-    imagem: '/projetos/europapravc.webp',
-    linkProjeto: 'https://europapravc.com/',
-    linkCodigo: '',
-    metricas: [
-      { id: 'usuarios', valor: '[X]' },
-      { id: 'integracoes', valor: '[Y]' },
-      { id: 'pedidos', valor: '[Z]' },
-    ],
-  },
-  {
     id: 'grupo-mais-saude',
     titulo: 'Grupo Mais Saúde',
     tags: ['React', 'JavaScript', 'CSS'],
