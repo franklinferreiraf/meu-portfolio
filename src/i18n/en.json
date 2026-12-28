@@ -159,29 +159,6 @@
         "arquitetura": "Salesforce platform: Apex for business logic, Lightning Web Components for the UI, Flow for automations and SOQL for queries.",
         "metricas": {}
       },
-      "europa-pra-vc": {
-        "descricao": "International platform for immigration and international trade services.",
-        "descricaoLonga": "International platform for immigration and international trade services, featuring a marketplace, admin dashboard and integration across multiple APIs. Built on a scalable architecture with a .NET back-end and a React front-end.",
-        "problema": "The complexity of immigration and international trade services called for a single, scalable platform integrated with several external services.",
-        "solucao": "A complete platform with marketplace, order management, user management and API integrations, backed by a scalable architecture.",
-        "funcionalidades": [
-          "API integrations",
-          "Marketplace",
-          "Admin dashboard",
-          "Order management",
-          "User management",
-          "Scalable architecture"
-        ],
-        "desafios": "Managing complex state and reliably integrating with multiple external service providers.",
-        "aprendizados": "Hands-on experience integrating third-party APIs and designing scalable architectures in .NET.",
-        "resultados": "Growth of the user base and operational stability at international scale.",
-        "arquitetura": ".NET back-end with clean architecture exposing REST APIs, React front-end and PostgreSQL database.",
-        "metricas": {
-          "usuarios": "registered users",
-          "integracoes": "external APIs integrated",
-          "pedidos": "orders processed per month"
-        }
-      },
       "grupo-mais-saude": {
         "descricao": "Institutional website for a medical clinic.",
         "descricaoLonga": "Institutional website for a medical clinic, focused on responsive design, SEO, performance and reusable components to make health information easier for patients to access.",
